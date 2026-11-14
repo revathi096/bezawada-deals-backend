@@ -5,9 +5,8 @@ from fastapi.responses import HTMLResponse
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 
-app = FastAPI(title="Bezawada Deals", version="1.0.0")
+app = FastAPI()
 
-# Static మరియు Templates ఫోల్డర్స్ సురక్షితంగా లోడ్ అవ్వడానికి
 if os.path.exists("public"):
     app.mount("/static", StaticFiles(directory="public"), name="static")
 
